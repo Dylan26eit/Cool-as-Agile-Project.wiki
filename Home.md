@@ -11,7 +11,7 @@
 # Iteration 1
 
 ## Stakeholder register 
-Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Stakeholder%20register.docx)
+Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Stakeholder%20register%20(2).docx)
 
 ## Personas
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Personas.docx)
