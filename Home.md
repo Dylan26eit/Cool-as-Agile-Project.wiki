@@ -7,6 +7,7 @@
 
 # Our repo contains the following materials for the Agile project
 --- 
+---
 
 # Iteration 1
 
