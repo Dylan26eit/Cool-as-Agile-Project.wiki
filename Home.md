@@ -20,6 +20,7 @@ Our complete Progress report for iteration 1 can be found
 
 ## Progress report
 Our complete Progress report for iteration 1 can be found
+
 ---
 # Iteration 2
 
