@@ -6,8 +6,7 @@
 * Connor
 
 # Our repo contains the following materials for the Agile project
------- 
-
+--- 
 
 # Iteration 1
 
@@ -40,5 +39,18 @@ Our complete Progress report for iteration 2 can be found [Click Here](https://g
 
 ---
 
+# Iteration 3
 
+## Risk register
+Our complete Risk register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/risk_register.docx)
 
+## User Acceptance Testing
+Our complete User Acceptance Testing can be found
+
+## Meeting report
+Our complete meeting report for iteration 3 can be found
+
+## Progress report
+Our complete Progress report for iteration 3 can be found
+
+---
