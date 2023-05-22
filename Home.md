@@ -17,10 +17,10 @@ Our complete stakeholder register can be found [Click Here](https://github.com/D
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Personas.docx)
 
 ## Meeting report
-Our complete Progress report for iteration 1 can be found
+Our complete Progress report for iteration 1 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Iteration%201%20Group%20Meeting%20Report%20.docx)
 
 ## Progress report
-Our complete Progress report for iteration 1 can be found
+Our complete Progress report for iteration 1 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Progress%20Report%20Iteration%201.docx)
 
 ---
 # Iteration 2
@@ -32,9 +32,9 @@ Our complete stakeholder register can be found [Click Here](https://github.com/D
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart%20.xlsx)
 
 ## Meeting report
-Our complete meeting report for iteration 2 can be found
+Our complete meeting report for iteration 2 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Iteration%202%20Group%20Meeting%20Report.docx)
 
 ## Progress report
-Our complete Progress report for iteration 2 can be found
+Our complete Progress report for iteration 2 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Iteration%202%20Progress%20Report.docx)
 
 
