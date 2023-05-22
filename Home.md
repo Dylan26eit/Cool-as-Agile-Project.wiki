@@ -22,7 +22,7 @@ Our complete Progress report for iteration 1 can be found
 Our complete Progress report for iteration 1 can be found
 
 # Iteration 2
---
+---
 ## Resource needs
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/resource_needs.docx)
 
