@@ -31,12 +31,10 @@ Our complete stakeholder register can be found [Click Here](https://github.com/D
 ## Gantt chart
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart%20.xlsx)
 
-## Meeting reports
-1. Our complete meeting report for iteration 1 can be found 
-1. Our complete meeting report for iteration 2 can be found
-1. Our complete meeting report for iteration 3 can be found
+## Meeting report
+Our complete meeting report for iteration 2 can be found
 
 ## Progress report
-1. Our complete Progress report for iteration 1 can be found
-1. Our complete Progress report for iteration 2 can be found
-1. Our complete Progress report for iteration 3 can be found
+Our complete Progress report for iteration 2 can be found
+
+
