@@ -3,7 +3,7 @@
 # Our group members are
 * Dylan 
 * Kade
-* Connan
+* Connor
 
 # Our repo contains the following materials for the Agile project 
 ## Stakeholder register 
