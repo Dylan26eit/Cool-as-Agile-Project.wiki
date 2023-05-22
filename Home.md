@@ -15,6 +15,8 @@ Our complete stakeholder register can be found [Click Here](https://github.com/D
 ## Personas
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Personas.docx)
 
+# Iteration 2
+
 ## Resource needs
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/resource_needs.docx)
 
