@@ -36,6 +36,8 @@ Our complete meeting report for iteration 2 can be found [Click Here](https://gi
 
 ## Progress report
 Our complete Progress report for iteration 2 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Iteration%202%20Progress%20Report.docx)
-----
+
+---
+
 
 
