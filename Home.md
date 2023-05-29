@@ -19,7 +19,7 @@ Link to our amazing website [Click Here](https://dylan26eit.github.io/Cool-as-Ag
 Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Stakeholder%20register..docx)
 
 ## Personas
-Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Personas.docx)
+Our complete Personas can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Personas.docx)
 
 ## Meeting report
 Our complete Progress report for iteration 1 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%201/Iteration%201%20Group%20Meeting%20Report%20.docx)
@@ -31,10 +31,10 @@ Our complete Progress report for iteration 1 can be found [Click Here](https://g
 # Iteration 2
 
 ## Resource needs
-Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/resource_needs.docx)
+Our complete Resource needs can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/resource_needs.docx)
 
 ## Gantt chart
-Our complete stakeholder register can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart%20.xlsx)
+Our complete Gantt chart can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart%20.xlsx)
 
 ## Meeting report
 Our complete meeting report for iteration 2 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Iteration%202%20Group%20Meeting%20Report.docx)
