@@ -1,6 +1,6 @@
 # Welcome to the Cool-as-Agile-Project wiki!
 ### Team: Piccolo
-# Our group members are
+## Our group members are
 * Dylan 
 * Kade
 * Connor
