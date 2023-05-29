@@ -9,7 +9,7 @@
 --- 
 
 ## Website
-Link to our amazing website [Click Here](https://dylan26eit.github.io/Cool-as-Agile-Project/index.html)
+### Link to our amazing website [Click Here](https://dylan26eit.github.io/Cool-as-Agile-Project/index.html)
 ---
 
 # Iteration 1
