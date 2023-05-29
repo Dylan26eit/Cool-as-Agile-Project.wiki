@@ -8,6 +8,9 @@
 # Our repo contains the following materials for the Agile project
 --- 
 
+# Website
+Link to our amazing website [Click Here](https://dylan26eit.github.io/Cool-as-Agile-Project/index.html)
+
 # Iteration 1
 
 ## Stakeholder register 
