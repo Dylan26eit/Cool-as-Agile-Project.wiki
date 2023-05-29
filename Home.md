@@ -1,4 +1,4 @@
-### Welcome to the Cool-as-Agile-Project wiki!
+# Welcome to the Cool-as-Agile-Project wiki!
 ### Team: Piccolo
 # Our group members are
 * Dylan 
