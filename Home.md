@@ -56,6 +56,6 @@ Our complete User Acceptance Testing can be found [Click Here](https://github.co
 Our complete meeting report for iteration 3 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/Iteration%203%20Group%20Meeting%20Report%20(3).docx)
 
 ## Progress report
-Our complete Progress report for iteration 3 can be found
+Our complete Progress report for iteration 3 can be found [Click Here] (Iteration 3/risk_register.docx)
 
 ---
