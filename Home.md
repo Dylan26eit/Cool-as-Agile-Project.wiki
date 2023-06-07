@@ -34,7 +34,7 @@ Our complete Progress report for iteration 1 can be found [Click Here](https://g
 Our complete Resource needs can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/resource_needs.docx)
 
 ## Gantt chart
-Our complete Gantt chart can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart%20.xlsx)
+Our complete Gantt chart can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Agile%20Gantt%20chart.xlsx)
 
 ## Meeting report
 Our complete meeting report for iteration 2 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%202/Iteration%202%20Group%20Meeting%20Report.docx)
@@ -53,9 +53,9 @@ Our complete Risk register can be found [Click Here](https://github.com/Dylan26e
 Our complete User Acceptance Testing can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/User%20Acceptance%20Tests%20(1).xlsx)
 
 ## Meeting report
-Our complete meeting report for iteration 3 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/Iteration%203%20Group%20Meeting%20Report%20(3).docx)
+Our complete meeting report for iteration 3 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/Iteration%203%20Group%20Meeting%20Report.docx)
 
 ## Progress report
-Our complete Progress report for iteration 3 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/risk_register.docx)
+Our complete Progress report for iteration 3 can be found [Click Here](https://github.com/Dylan26eit/Cool-as-Agile-Project/blob/main/Iteration%203/Iteration%203%20Progress%20Report.docx)
 
 ---
